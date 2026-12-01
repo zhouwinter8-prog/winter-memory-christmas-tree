@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.zip
+.env
+.env.*
+
+.openai/
+.edgeone/
+node_modules/
+.DS_Store
+Thumbs.db
